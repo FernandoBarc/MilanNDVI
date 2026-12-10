@@ -6,4 +6,4 @@ The area presents a combination of water bodies, dispersed urban areas, agricult
 
 The focus of the work is on the Normalized Difference Vegetation Index, which correlates to vegetation health and its possible correlations to other bands present in the Sentinel 2 dataset.
 
-[NDVI Change detection map](output_files/imges/ChangeDetectionMap.jpeg)
+![NDVI Change detection map](output_files/imges/ChangeDetectionMap.jpeg)
