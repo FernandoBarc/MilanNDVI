@@ -1,0 +1,21 @@
+.ipynb_checkpoints/
+# 11026049_Lab_1.docx
+11026049_Lab_1.pdf
+Asignment_1.qgz
+Assignment 1.pdf
+MapTemplate_1.qpt
+NDVI_StatisClassification.sld
+# Sentinel2BatchClipping_1.py
+# Sentinel2CloudMasking_1.py
+# Sentinel2Mosaic_1.py
+# SpiderChart.ipynb
+input_data/
+output_files/imges
+output_files/imges
+output_files/SampledPointsOutput.xlsx
+output_files/newplot.png
+output_files/SampledPointsOutput.qmd     
+output_files/sentinel2_spider.html
+output_files/SampledPointsOutput_v2.csv  
+output_files/styles
+sat_input/
