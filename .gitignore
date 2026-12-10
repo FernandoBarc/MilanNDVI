@@ -10,8 +10,10 @@ NDVI_StatisClassification.sld
 # Sentinel2Mosaic_1.py
 # SpiderChart.ipynb
 input_data/
-output_files/imges
-output_files/imges
+output_files/imges/*.tif
+output_files/imges/*.vrt
+output_files/imges/*.xml
+output_files/imges/*.csv
 output_files/SampledPointsOutput.xlsx
 output_files/newplot.png
 output_files/SampledPointsOutput.qmd     
